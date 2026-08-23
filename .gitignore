@@ -1,0 +1,14 @@
+# 每个客户都必须拥有自己的私有数据目录；这些文件不进入通用 Skill 包。
+customer-data/wechat_config.json
+customer-data/keyword_library.json
+customer-data/used_keywords.json
+customer-data/keyword_rules.json
+customer-data/import-reports/
+customer-data/*.backup.json
+daily/
+.runtime/
+scripts/_figtmp/
+scripts/_cover_*.png
+__pycache__/
+scripts/__pycache__/
+tests/__pycache__/

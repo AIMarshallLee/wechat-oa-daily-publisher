@@ -1,0 +1,6 @@
+{
+  "appid": "wxYOUR_APPID_HERE",
+  "secret": "YOUR_APPSECRET_HERE",
+  "author": "作者显示名",
+  "brand": "品牌名（显示在封面底部，可留空）"
+}
